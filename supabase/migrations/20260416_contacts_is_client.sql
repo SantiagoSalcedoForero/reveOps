@@ -1,0 +1,3 @@
+ALTER TABLE public.contacts
+  ADD COLUMN IF NOT EXISTS is_client BOOLEAN DEFAULT false,
+  ADD COLUMN IF NOT EXISTS client_since DATE;
